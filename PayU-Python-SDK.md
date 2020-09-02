@@ -9,6 +9,13 @@ $pip install payu-sdk
 
 ```
 ----------
+----------
+Installation Manually
+-------------
+```
+download zip from releases, unzip and just drag & drop payu folder at your end.
+```
+----------
 **Usage**
 You need to set up your key and salt values, you can find in your dashboard.
 
