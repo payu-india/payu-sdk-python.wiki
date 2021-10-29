@@ -46,6 +46,7 @@ To generate API hash you'll need majorly four params (i.e. key,command,var1,salt
 
     apiHash = payu_sdk.Hasher.APIHash(hashForAPI)
 You can pass command & var1 as params : 
+
     params = {"command":"verify_payment","var1":"7fa6c4783a363b3da573"}
 
 
