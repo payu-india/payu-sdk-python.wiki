@@ -78,7 +78,7 @@ sample payload :
 
 ii). Verify Payment Status by PayUID : This API gives you the status of the transaction similar to verify_payment API. The only difference is that the input parameter in this API (i.e. var1) is the PayUID (MihpayID) generated at PayU’s end.
 
-    res = paymentAPI.verifyPayment.verifyPaymentStatusByTransactionID(payload_verifyPayment)
+    res = paymentAPI.verifyPayment.verifyPaymentStatusByPayUID(payload_verifyPayment)
 
 
 3). Refund APIs: This API is used to check the status of refund/cancel requests. Whenever the cancel_refund_transaction API is executed successfully, a request ID is returned in the output parameters for that particular request, var1 is Request ID 
