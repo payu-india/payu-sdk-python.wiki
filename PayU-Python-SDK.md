@@ -27,7 +27,7 @@ download zip from releases, unzip and just drag & drop payu-sdk folder at your e
 You need to set up your key and salt values, you can find in your dashboard.
 
     import payu_sdk
-    client = payu_sdk.payUClient("<key>","<salt>)
+    client = payu_sdk.payUClient("<key>","<salt>")
 
 Next you have to collect payment params needed to make a payment request e.g.
 
