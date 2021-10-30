@@ -44,7 +44,7 @@ To get the payment hash you need to call generate_hash function as follows:
 
 To generate API hash you'll need majorly four params (i.e. key,command,var1,salt), you can call inbuilt APIHash as follows:
 
-    apiHash = payu_sdk.Hasher.APIHash(hashForAPI)
+    apiHash = payu_sdk.Hasher.APIHash(params)
 You can pass command & var1 as params : 
 
     params = {"command":"verify_payment","var1":"7fa6c4783a363b3da573"}
