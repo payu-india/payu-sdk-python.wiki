@@ -64,6 +64,31 @@ Sample payload e.g.
 ` payload="key=JPM7Fg&txnid=Y0l9PfSUr4b0Yf&amount=10.00&firstname=Ashish&email=test@gmail.com&phone=9876543210&productinfo=iPhone&pg=cash&bankcode=cash&surl=https://apiplayground-response.herokuapp.com/&furl=https://apiplayground-response.herokuapp.com/&hash=4c6b9f46b8bcbcabec24dcda88f74d317b6a75b94c019cdd7fad70320a8614031d7fd9a1d6f1bc63deb9ba026429c83d5db31805f88b4a74f565e664a5f85d20" `
 
 
+Sample page:
+
+`<html>`
+`<head>`
+`</head>`
+`<body>`
+`<form action='https://test.payu.in/_payment' method='post'>`
+`<input type="hidden" name="firstname" value="Ashish" />`
+`<input type="hidden" name="lastname" value="Kumar" />`
+`<input type="hidden" name="phone" value="9876543210" />`
+`<input type="hidden" name="key" value="JPM7Fg" />`
+`<input type="hidden" name="hash" value ="4c6b9f46b8bcbcabec24dcda88f74d317b6a75b94c019cdd7fad70320a8614031d7fd9a1d6f1bc63deb9ba026429c83d5db31805f88b4a74f565e664a5f85d20"/>`
+`<input type="hidden" name="surl" value="https://apiplayground-response.herokuapp.com" />`
+
+`<input type="hidden" name="curl" value="https://apiplayground-response.herokuapp.com" />`
+`<input type="hidden" name="furl" value="https://apiplayground-response.herokuapp.com" />`
+`<input type="hidden" name="txnid" value="Y0l9PfSUr4b0Yf" />`
+`<input type="hidden" name="productinfo" value="iPhone" />`
+`<input type="hidden" name="amount" value="10.00" />`
+`<input type="hidden" name="email" value="test@gmail.com" />`
+`<input type= "submit" value="submit">`
+`</form>`
+`</body>`
+`</html>`
+
 2). Verify payment API call : This API gives you the status of the transaction.We recommend to use this API to reconcile with PayU’s database once you receive the response. It has two types:
 
     from payu_sdk.API import paymentAPI
